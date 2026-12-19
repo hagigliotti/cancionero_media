@@ -40,7 +40,6 @@ Textos de dominio público, convertidos con `biblia_a_json.py` desde
 | pt | BLIVRE | Bíblia Livre (2018) | CC BY 3.0 BR · Diego Santos, Mario Sérgio e Marco Teles |
 | pt | BLTR | Bíblia Livre (Textus Receptus) (2018) | CC BY 3.0 BR · Diego Santos, Mario Sérgio e Marco Teles |
 | pt | NVA | Nova Versão de Acesso Livre (2020) | CC BY-SA 4.0 · Diego Santos e Marco Teles |
-
 | en | KJVA | King James con Apócrifos (1769) | Public domain |
 | en | JPS | Tanakh JPS (1917) | Public domain · Jewish Publication Society |
 | la | VULG | Vulgata Clementina (1592) | Dominio público |
